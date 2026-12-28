@@ -1,0 +1,8 @@
+/* Shared by the work page and the case studies.
+   Content passes under the header, so it gets a ground of its own. */
+:is(.work, .case) .hud { bottom: auto; height: calc(var(--edge) + var(--mono) * 6.4); }
+:is(.work, .case) .hud::before { content: ''; position: absolute; inset: 0 0 -2.5rem; background: linear-gradient(#191814 62%, rgb(25 24 20 / 0)); opacity: 0; transition: opacity 0.4s; }
+:is(.work, .case) .hud.away::before { opacity: 1; }
+@media (max-width: 900px) {
+  :is(.work, .case) .hud.away { height: calc(var(--edge) + var(--mono) * 4); }
+}

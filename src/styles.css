@@ -27,8 +27,8 @@
   --col-2: 27%;
   --col-3: 52.1%;
 
-  /* Font size at which "anudeep.design" fills one unit of width (measured from the font). */
-  --fit: 0.1465;
+  /* Font size at which "anudeep bayard" fills one unit of width (measured from the font). */
+  --fit: 0.1455;
 }
 
 *,
@@ -139,6 +139,7 @@ nav a[aria-current]::after { transform: scaleX(1); }
   margin-left: -0.045em;
 }
 .part { display: inline-block; clip-path: inset(-0.1em -0.2em -0.16em); }
+.part + .part { margin-left: 0.2em; }
 .ch { display: inline-block; margin-left: var(--k, 0); will-change: transform; }
 
 #grab {
@@ -323,6 +324,7 @@ dd + dt { margin-top: 1em; }
     transform: none;
   }
   .part { display: block; }
+  .part + .part { margin-left: -0.03em; }
   .part + .part .ch:first-child { margin-left: 0; }
 
   .foot { display: grid; grid-template-columns: 1fr auto; }
